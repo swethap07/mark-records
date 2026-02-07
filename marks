@@ -1,0 +1,35 @@
+//Swetha ISP
+#include<stdio.h>
+void main()
+{
+    int n,i,mark;
+    int s1=0;
+    int s2=0;
+    int s3=0;
+    int s4=0;
+    printf("enter the number of students:");
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        printf("enter the marks:");
+        scanf("%d",&mark);
+        if (mark>=81 && mark<=100)
+        {
+            s1++;
+        }
+        else if (mark>=61)
+        {
+            s2++;
+        }
+        else if (mark>=41)
+        {
+            s3++;
+        }
+        else
+        {
+            s4++;
+        }
+    }
+    printf("\n more than 80: %d\n more than 60:%d\n more than 40:%d\n 40 or less:%d\n ",s1,s1+s2,s1+s2+s3,s4);
+    printf("\n students scored btw 81-100:%d\nstudents scored btw 61-80:%d\nstudents scored btw 41-60:%d\nstudents scored btw 0-40:%d",s1,s2,s3,s4);
+}
